@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Python (icon generation scripts)
+__pycache__/
+*.pyc
+
+# Original screen-recording source (13 MB HEVC; the repo ships the
+# re-encoded docs/demonstration.mp4 + .gif instead)
+docs/demonstration-src.mp4
